@@ -1,4 +1,4 @@
-import '@/app/ui/globals.css';
+import '@/app/ui/global.css';
 //这被称为根布局，是必需的。你添加到根布局的任何 UI 将在应用程序中的所有页面之间共享。你可以使用根布局来修改 <html> 和 <body> 标签，添加元数据（关于元数据的更多内容将在后面的章节中学到）。
 import { inter } from '@/app/ui/fonts';
 export default function RootLayout({
